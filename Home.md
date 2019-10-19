@@ -1,9 +1,13 @@
 Welcome to the JWTAuthentication wiki!
 ---------------------------------------------------------------------
-Contribution:
-Lab Id: 4_1
-Class Id: 7, Avinash Ganguri (16293133) Done – JWT Token Connections, Documentation
-Class Id: 9, Sri Sai Nikhil Kantipudi (16292907) Done – Frontend, Video
+**Contribution:**
+
+**Lab Id: 4_1**
+
+**Class Id: 7**, _Avinash Ganguri (16293133)_ Done – JWT Token Connections, Documentation
+
+**Class Id: 9**, _Sri Sai Nikhil Kantipudi (16292907)_ Done – Frontend, Video
+
 
 1.	Login Page
 
